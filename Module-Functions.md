@@ -1,5 +1,3 @@
-# Module Functions
-
 These are the functions located within the module itself.
 
 ## Export-StigCKL
