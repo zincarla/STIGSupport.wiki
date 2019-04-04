@@ -1,5 +1,13 @@
 These are the functions located within the module itself.
 
+## Convert-ManualXCCDFToCKL
+
+Converts an XCCDF as downloaded from the DISA stig repository into a blank CKL file. (Similiar to open a STIG with Stig Viewer and saving a blank CKL)
+
+```powershell
+Convert-ManualXCCDFToCKL -XCCDFPath "C:\Data\U_MyApp_Manual.xccdf" -SaveLocation "C:\Data\MyChecklist.ckl"
+```
+
 ## Export-StigCKL
 
 Saves a loaded CKL file to disk
